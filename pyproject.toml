@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pkcnic"
+version = "0.1.0"
+description = "Validate, format, and mask Pakistani CNIC numbers"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+keywords = ["pakistan", "cnic", "validation", "formatting"]
+
+[project.urls]
+Homepage = "https://github.com/alihassan26766215-crypto/pkcnic"
+
+[tool.setuptools.packages.find]
+where = ["src"]
