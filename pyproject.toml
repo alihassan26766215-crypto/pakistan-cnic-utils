@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pkcnic"
+name = "pakistan-cnic-utils"
 version = "0.1.0"
 description = "Validate, format, and mask Pakistani CNIC numbers"
 readme = "README.md"
