@@ -7,7 +7,7 @@ Forms and apps in Pakistan receive CNICs in many shapes (`3520212345671`, `35202
 
 ## Install
 ```bash
-pip install pkcnic
+pip install pakistan-cnic-utils
 ```
 
 ## Usage
